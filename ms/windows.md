@@ -8,52 +8,51 @@
 - [powercfg](#powercfg)
 - [Disable BitLocker](#disable-bitlocker)
 - [Networking](#networking)
-  - [IP](#ip)
-  - [VLAN](#vlan)
+    - [IP](#ip)
+    - [VLAN](#vlan)
 - [Restore OS](#restore-os)
 - [DotNet versions query](#dotnet-versions-query)
 - [Configuration](#configuration)
-  - [Disable Windows Defender](#disable-windows-defender)
-  - [Disable update](#disable-update)
-  - [Registry locations](#registry-locations)
-  - [NFS mount](#nfs-mount)
-  - [Fix cifs/share mount](#fix-cifsshare-mount)
+    - [Disable Windows Defender](#disable-windows-defender)
+    - [Disable update](#disable-update)
+    - [Registry locations](#registry-locations)
+    - [NFS mount](#nfs-mount)
+    - [Fix cifs/share mount](#fix-cifsshare-mount)
 - [Installation](#installation)
-  - [Tools](#tools)
-  - [Force OOBE](#force-oobe)
+    - [Tools](#tools)
+    - [Force OOBE](#force-oobe)
 - [BCD](#bcd)
-  - [Fix boot](#fix-boot)
-    - [update-grub](#update-grub)
-  - [Fix boot partiton](#fix-boot-partiton)
-    - [EFI](#efi)
-  - [Copy Boot Entries](#copy-boot-entries)
-  - [disk ATTRIBUTES](#disk-attributes)
-  - [IDE to AHCI after Installation](#ide-to-ahci-after-installation)
-  - [Uninstall software in safemode](#uninstall-software-in-safemode)
+    - [Fix boot](#fix-boot)
+        - [update-grub](#update-grub)
+    - [Fix boot partiton](#fix-boot-partiton)
+        - [EFI](#efi)
+    - [disk ATTRIBUTES](#disk-attributes)
+    - [IDE to AHCI after Installation](#ide-to-ahci-after-installation)
+    - [Uninstall software in safemode](#uninstall-software-in-safemode)
 - [services.msc](#servicesmsc)
 - [VS proxy](#vs-proxy)
 - [AD](#ad)
-  - [DC DNS](#dc-dns)
+    - [DC DNS](#dc-dns)
 - [Graphic](#graphic)
 - [Storge](#storge)
 - [Link](#link)
 - [CMD Tools](#cmd-tools)
-  - [Check and unclock file](#check-and-unclock-file)
-  - [Media Transfer Protocol](#media-transfer-protocol)
+    - [Check and unclock file](#check-and-unclock-file)
+    - [Media Transfer Protocol](#media-transfer-protocol)
 - [Server Core](#server-core)
-  - [MMC](#mmc)
+    - [MMC](#mmc)
 - [GUI Tools](#gui-tools)
-  - [sysinternals tools](#sysinternals-tools)
+    - [sysinternals tools](#sysinternals-tools)
 - [Linux Clients](#linux-clients)
 - [WLAN Hosted Network](#wlan-hosted-network)
 - [简繁体转换](#简繁体转换)
 - [mstsc](#mstsc)
-  - [GPU - NVIDIA](#gpu---nvidia)
-  - [CredSSP](#credssp)
+    - [GPU - NVIDIA](#gpu---nvidia)
+    - [CredSSP](#credssp)
 - [Disk tools](#disk-tools)
 - [KMS Activation](#kms-activation)
-  - [Windows](#windows)
-  - [Office](#office)
+    - [Windows](#windows)
+    - [Office](#office)
 
 <!-- /TOC -->
 
@@ -200,7 +199,9 @@ https://docs.microsoft.com/en-us/windows-hardware/drivers/devtest/adding-boot-en
 ## Fix boot partiton
 https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/bcdboot-command-line-options-techref-di#command-line-options
 
-    bcdboot C:\Windows /s S: /f all
+    bcdboot X:\Windows /s [system partition] /f [UEFI/BIOS/ALL] /v
+    - UEFI/GPT : \EFI\Microsoft\Boot
+    - BIOS/MBR : \Boot
 
 ### EFI
 \EFI\Boot\bootx64.efi
@@ -211,19 +212,12 @@ https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/bcdboot-co
     select partition 2
     assign letter=b
 
-    bcdboot c:\windows /s h: /f UEFI
-
-## Copy Boot Entries 
-
     diskpart>
-    list disk # check column Gpt
-    list vol  # check column Label/Info: "System"
+    list disk # check column `Gpt`  = "*"
+    list vol  # check column `Info` = "System"
 
-    # Do Not use PowerShell
-    bcdedit /store g:\boot/bcd
-    bcdedit /copy {current} /d "new" 
-    bcdedit /set {}  device partition=W:
-    bcdedit /set {}  osdevice partition=W:
+    bcdboot x:\windows /s b: /f UEFI
+
     bcdedit /set {current} description "Windows 11 21H2"
 
 ## disk ATTRIBUTES

@@ -1,16 +1,22 @@
+- [Ref](#ref)
 - [WireGuard - C](#wireguard---c)
     - [key](#key)
     - [wg-quick](#wg-quick)
     - [forwarding](#forwarding)
 - [Tailscale](#tailscale)
     - [Subnet](#subnet)
+    - [Exit Node](#exit-node)
+        - [client](#client)
 - [zerotier](#zerotier)
     - [Moons](#moons)
 - [nebula - go](#nebula---go)
 - [L2TP](#l2tp)
     - [v3](#v3)
 
-L4: [/nw/proxy/](/nw/proxy/)
+# Ref
+
+- L4: [/nw/proxy/](/nw/proxy/)
+- OVPN: [OpenWRT](/OpenWrt/VPN/) | [Mikrotik](/nw/mikrotik/#openvpn)
 
 # WireGuard - C
 - debug: https://www.wireguard.com/quickstart/#debug-info
@@ -79,20 +85,37 @@ home gateway
 Free for Personal: https://tailscale.com/pricing/  
 
     curl -fsSL https://tailscale.com/install.sh | sh
-    sysctl -w net.ipv4.ip_forward=1
-    sysctl -w net.ipv6.conf.all.forwarding=1
-    tailscale up --advertise-exit-node # enable on WebUI: Edit route settings
     tailscale status
 
 - Console: https://login.tailscale.com/admin/machines  
 - relay: https://tailscale.com/kb/1118/custom-derp-servers/
+- headscale: https://headscale.net/development/setup/install/official/
 
 ## Subnet
 https://tailscale.com/kb/1019/subnets#connect-to-tailscale-as-a-subnet-router
 
 - Linux: Enable IP forwarding
 - Web: Edit route settings / Access Controls
-  
+
+## Exit Node
+
+    tailscale up --advertise-exit-node # enable on WebUI: Edit route settings
+
+https://tailscale.com/docs/features/subnet-routers#enable-ip-forwarding
+
+    echo 'net.ipv4.ip_forward = 1' | tee -a /etc/sysctl.d/99-tailscale.conf
+    echo 'net.ipv6.conf.all.forwarding = 1' | tee -a /etc/sysctl.d/99-tailscale.conf
+    sysctl -p /etc/sysctl.d/99-tailscale.conf
+
+https://tailscale.com/docs/reference/best-practices/performance#ethtool-configuration
+
+    NETDEV=$(ip -o route get 8.8.8.8 | cut -f 5 -d " ")
+    ethtool -K $NETDEV rx-udp-gro-forwarding on rx-gro-list off  
+
+### client
+
+    tailscale set --exit-node=<Empty to remove>
+
 # zerotier
 
     curl -s https://install.zerotier.com | sudo bash

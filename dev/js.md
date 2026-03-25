@@ -14,12 +14,6 @@
   - [events](#events)
 - [JSX](#jsx)
 - [MDX](#mdx)
-- [node](#node)
-  - [Install](#install)
-  - [Node Package Manage](#node-package-manage)
-  - [Version Manager](#version-manager)
-    - [volta](#volta)
-    - [nvm](#nvm)
 
 <!-- /TOC -->
 
@@ -77,30 +71,3 @@ an XML-like syntax extension to ECMAScript without any defined semantics: https:
 # MDX
 JSX + Markdown: https://mdxjs.com/docs/what-is-mdx/
 
-# node
-Schedule
-![](https://raw.githubusercontent.com/nodejs/Release/master/schedule.svg)
-
-## Install
-
-    apt update && apt install nodejs npm
-    corepack enable # ls .cache/node/corepack
-    corepack enable npm # globally
-    corepack install --global pnpm@*
-
-## Node Package Manage
-
-    Default/Simple: npm.
-    Large Teams/Monorepo: Yarn (for features) or pnpm (for efficiency).
-    Speed/Efficiency: pnpm
-
-## Version Manager
-### volta
-https://volta.sh/
-
-    curl https://get.volta.sh | bash
-    volta list
-    volta install node@18
-
-### nvm
-https://github.com/nvm-sh/nvm

@@ -1,27 +1,28 @@
 - [Install on X86](#install-on-x86)
 - [run as Container](#run-as-container)
-  - [macvlan - access host](#macvlan---access-host)
-  - [ipvlan](#ipvlan)
+    - [macvlan - access host](#macvlan---access-host)
+    - [ipvlan](#ipvlan)
 - [run as VM](#run-as-vm)
-  - [QEMU NIC](#qemu-nic)
+    - [QEMU NIC](#qemu-nic)
 - [Docker](#docker)
 - [network](#network)
-  - [DSA](#dsa)
-  - [/etc/config/](#etcconfig)
+    - [DSA](#dsa)
+    - [/etc/config/](#etcconfig)
 - [DHCP/DNS](#dhcpdns)
 - [QoS](#qos)
-  - [SQM](#sqm)
-  - [nftables](#nftables)
+    - [SQM](#sqm)
+    - [nftables](#nftables)
 - [Tailscale](#tailscale)
 - [Mesh](#mesh)
-  - [bat-adv](#bat-adv)
-  - [Mode 802.11s](#mode-80211s)
-  - [Mode AP - 802.11r](#mode-ap---80211r)
+    - [bat-adv](#bat-adv)
+    - [Mode 802.11s](#mode-80211s)
+    - [Mode AP - 802.11r](#mode-ap---80211r)
 - [Switch Chip](#switch-chip)
-  - [Bridged AP Setup](#bridged-ap-setup)
+    - [Bridged AP Setup](#bridged-ap-setup)
 - [Controller - OpenWISP](#controller---openwisp)
 - [Compile](#compile)
-  - [Version](#version)
+    - [Version](#version)
+- [Wireshark](#wireshark)
 
 
 # Install on X86
@@ -40,12 +41,12 @@ https://openwrt.org/docs/guide-user/installation/openwrt_x86
 - https://supes.top/docker%E7%89%88openwrt%E6%97%81%E8%B7%AF%E7%94%B1%E5%AE%89%E8%A3%85%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B/
 - https://mlapp.cn/376.html
 
-    ip link set vlan.10 promisc on
-    docker network create -d macvlan --subnet=10.0.0.0/8 --gateway=10.0.0.1 -o parent=vlan.10 macnet
-    docker network ls && docker network inspect macnet
-    docker run --restart unless-stopped --name openwrt -d --network macnet --privileged sulinggg/openwrt:x86_64 /sbin/init # root/password
-
 ```
+ip link set vlan.10 promisc on
+docker network create -d macvlan --subnet=10.0.0.0/8 --gateway=10.0.0.1 -o parent=vlan.10 macnet
+docker network ls && docker network inspect macnet
+docker run --restart unless-stopped --name openwrt -d --network macnet --privileged sulinggg/openwrt:x86_64 /sbin/init # root/password
+
 docker exec -it openwrt /bin/sh # vim /etc/config/network // edit ip/gw & restart
 
 config interface 'lan'
@@ -246,3 +247,6 @@ Extra packages ---> ipv6helper
     CONFIG_VERSION_DIST="##.##-SNAPSHOT"
     CONFIG_VERSION_NUMBER="OpenWrt"
 
+# Wireshark
+- UI: click left icon of text `SSH remote capture` (no password save)
+- CMD: https://openwrt.org/docs/guide-user/firewall/misc/tcpdump_wireshark

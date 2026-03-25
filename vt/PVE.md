@@ -48,11 +48,24 @@ https://pve.proxmox.com/wiki/Storage  or
 
 # nfs
     
-    pvesm scan nfs 192.168.88.8
-    vi /etc/pve/storage.cfg # {IP}/pve-docs/chapter-pvesm.html
-    pvesm remove iso-templates # rm above added lines
-    pvesm status # create /template on NAS if `Permission denied` on PVE
-    grep nfs /proc/mount
+```
+pvesm scan nfs 192.168.88.8
+
+vi /etc/pve/storage.cfg # {IP}/pve-docs/chapter-pvesm.html
+
+nfs: iso-templates
+        path /mnt/pve/iso-templates
+        server 192.168.88.8
+        export /fs/1000/nfs
+        options vers=3,soft
+        content iso
+
+pvesm status # create /template on NAS if `Permission denied` on PVE
+umount -f -l iso-templates # fix `Stale file handle`
+
+pvesm remove iso-templates # rm above added lines
+grep nfs /proc/mount
+```
 
 # Disk
 

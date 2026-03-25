@@ -227,6 +227,7 @@ LAN: https://docs.docker.com/registry/configuration/#proxy
 ## Proxy
 23.0+ : https://docs.docker.com/reference/cli/dockerd/#proxy-configuration
 - daemon configuration file : /etc/docker/daemon.json 
+    - https://docs.docker.com/reference/cli/dockerd/#daemon-configuration-file
 - command-line options : https://pkg.go.dev/golang.org/x/net/http/httpproxy#Config
 
 https://docs.docker.com/config/daemon/proxy/#environment-variables

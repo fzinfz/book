@@ -2,27 +2,30 @@
 
 - [Cert check](#cert-check)
 - [Cryptography](#cryptography)
-  - [Key exchange or key establishment](#key-exchange-or-key-establishment)
-  - [cipher or cypher](#cipher-or-cypher)
-  - [Cryptography libraries compare](#cryptography-libraries-compare)
-  - [X.509](#x509)
-  - [Certificate Revocation List (or CRL)](#certificate-revocation-list-or-crl)
-  - [TLS Extensions - Certificate Status Request](#tls-extensions---certificate-status-request)
-  - [Certificate formats](#certificate-formats)
-  - [ECDSA vs RSA](#ecdsa-vs-rsa)
+    - [Key exchange or key establishment](#key-exchange-or-key-establishment)
+    - [cipher or cypher](#cipher-or-cypher)
+    - [Cryptography libraries compare](#cryptography-libraries-compare)
+    - [X.509](#x509)
+    - [Certificate Revocation List (or CRL)](#certificate-revocation-list-or-crl)
+    - [TLS Extensions - Certificate Status Request](#tls-extensions---certificate-status-request)
+    - [Certificate formats](#certificate-formats)
+    - [ECDSA vs RSA](#ecdsa-vs-rsa)
 - [SSL](#ssl)
-  - [Private Key](#private-key)
-  - [Let's Encrypt](#lets-encrypt)
-    - [Wildcard](#wildcard)
-  - [OpenSSL](#openssl)
+    - [Private Key](#private-key)
+    - [Let's Encrypt](#lets-encrypt)
+        - [Wildcard](#wildcard)
+    - [OpenSSL](#openssl)
 - [PEM (.pem, .crt, .cer) to PFX](#pem-pem-crt-cer-to-pfx)
-  - [Mozilla SSL Configuration Generator](#mozilla-ssl-configuration-generator)
+    - [Mozilla SSL Configuration Generator](#mozilla-ssl-configuration-generator)
 - [Nginx](#nginx)
-  - [SSL](#ssl-1)
+    - [SSL](#ssl-1)
 
 <!-- /TOC -->
 
 # Cert check
+
+    openssl x509 -text -noout -in local.cer
+
 443: https://www.ssllabs.com/ssltest/  
 non-443: https://www.immuniweb.com/ssl/
 

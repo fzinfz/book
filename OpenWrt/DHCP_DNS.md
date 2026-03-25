@@ -4,6 +4,7 @@
     - [uci](#uci)
 - [Lease Time](#lease-time)
     - [per client](#per-client)
+    - [remove active](#remove-active)
 
 # Docs
 https://openwrt.org/docs/guide-user/base-system/dhcp_configuration
@@ -41,3 +42,8 @@ https://openwrt.org/docs/guide-user/base-system/dhcp_configuration
 https://openwrt.org/docs/guide-user/dhcp/dhcp_configuration#dhcp_pools
 
 luci: http://wrt.lan/cgi-bin/luci/admin/network/dhcp
+
+## remove active
+
+    vi /tmp/dhcp.leases
+    /etc/init.d/dnsmasq restart

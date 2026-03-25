@@ -2,6 +2,7 @@
 
 - [arm/mipsel/x86 packages](#armmipselx86-packages)
 - [Mi](#mi)
+- [iKuai](#ikuai)
 - [UBNT](#ubnt)
     - [UNMS](#unms)
 - [ER-X](#er-x)
@@ -21,7 +22,7 @@
 - [Unifi](#unifi)
     - [Unifi-AC-Lite/LR](#unifi-ac-litelr)
     - [Controller Web](#controller-web)
-- [NanoStation® M](#nanostation-m)
+    - [NanoStation® M](#nanostation-m)
 
 <!-- /TOC -->
 
@@ -40,6 +41,15 @@ http://pkg.entware.net/binaries/mipsel/
 
 # Mi
 MIWIFIRepairTool: https://www1.miwifi.com/miwifi_download.html
+
+# iKuai
+https://www.ikuai8.com/component/download
+- mem : 32bit 512M / 64bit 2G | HDD 1G most for log | https://www.ikuai8.com/support/install/yjcs.html 
+- defaults: 1st port LAN | admin/admin
+- allow WAN web： /login#/equipmentSetting/loginManagement
+- cloud qr: /login#/equipmentSetting/cloudServiceBinding
+- dhcp hostname: /login#/networkConfiguration/internalAndExternalNetworkSettings/editLanWan
+- v4 : ovpn yes | wg ent only
 
 # UBNT
 ## UNMS
@@ -214,5 +224,5 @@ BZ.v3.7.5# set-inform http://unifi:8080/inform
     Settings - Sie DEVICE AUTHENTICATION
     Every minor setting change on controller causes SSID reset.
 
-# NanoStation® M
+## NanoStation® M
 https://www.ui.com/download/airmax-m/nanostationm

@@ -1,6 +1,5 @@
 <!-- TOC -->
 
-- [tools](#tools)
 - [uv](#uv)
   - [scripts](#scripts)
   - [Projects](#projects)
@@ -28,21 +27,17 @@
   - [Sanic](#sanic)
   - [API Server](#api-server)
 - [WSDL](#wsdl)
+- [tools](#tools)
 
 <!-- /TOC -->
-
-# tools
-
-    uv pip install pydantic # Data validation using Python type hints
 
 # uv
 https://pypi.org/project/uv/
 
-    powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex" # wget uv/uvw/uvx , v0.9.2 < 60MB
-    pip install uv
-    uv self update
+    powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex" # uv/uvx/uvw , v0.9.2 < 60MB
+    curl -LsSf https://astral.sh/uv/install.sh | sh                                    # uv/uvx
+    uv self update # ~/.local/bin (win+linux)
 
-    curl -LsSf https://astral.sh/uv/install.sh | sh # Debian
     uv python install 3.14 3.12 # around 20MB each
     uv python list # supported versions & local path
 
@@ -268,3 +263,10 @@ http://www.hug.rest/
 # WSDL
 http://www.soapclient.com/xml/soapresponder.wsdl  
 http://download.oracle.com/otn_hosted_doc/jdeveloper/1012/web_services/ws_wsdlstructure.html
+
+# tools
+pkg | for | link
+-- | -- | --
+pydantic | Data validation using Python type hints | https://docs.pydantic.dev/latest/why/#type-hints
+mypy | static type checker | https://mypy.readthedocs.io/en/stable/getting_started.html#dynamic-vs-static-typing
+ruff | linter and formatter | https://docs.astral.sh/ruff/tutorial/

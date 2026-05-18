@@ -16,9 +16,8 @@ Docker Cmd Helper | https://html.ferro.pro/docker.html
 .md <-> .rst | https://pandoc.org/try/
 
 # Search Engines
-- https://bard.google.com/
-- https://you.com/
-- More: https://github.com/edoardottt/awesome-hacker-search-engines
+https://github.com/edoardottt/awesome-hacker-search-engines
 
 # Linux
-cron explain: https://crontab.guru/
+- cron explain: https://crontab.guru/
+- https://explainshell.com/

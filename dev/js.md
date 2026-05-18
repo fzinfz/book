@@ -1,5 +1,6 @@
 <!-- TOC -->
 
+- [Toolbox](#toolbox)
 - [Frameworks](#frameworks)
 - [UI](#ui)
 - [Basic](#basic)
@@ -16,6 +17,12 @@
 - [MDX](#mdx)
 
 <!-- /TOC -->
+
+# Toolbox
+https://bun.sh/
+
+    powershell -c "irm bun.sh/install.ps1 | iex"
+    curl -fsSL https://bun.sh/install | bash
 
 # Frameworks
 - Vue: https://nuxtjs.org/

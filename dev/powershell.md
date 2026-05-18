@@ -1,7 +1,9 @@
 <!-- TOC -->
 
+- [aliases](#aliases)
 - [Basic](#basic)
 - [disk](#disk)
+- [zip folders](#zip-folders)
 - [list top processes sort by memory](#list-top-processes-sort-by-memory)
 - [sum memory of all processes](#sum-memory-of-all-processes)
 - [list and grep process members](#list-and-grep-process-members)
@@ -23,6 +25,12 @@
 
 # disk
     GWMI -namespace root\cimv2 -class win32_volume | FL -property DriveLetter, DeviceID
+
+# zip folders
+
+    Get-ChildItem -Directory | ForEach-Object {
+        Compress-Archive -Path $_.FullName -DestinationPath "$($_.Name).zip" -Force
+    }
 
 # list top processes sort by memory
     Get-Process | Sort WorkingSet -Descending  | select-object  Id, Name, 

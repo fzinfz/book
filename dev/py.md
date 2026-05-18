@@ -44,6 +44,7 @@ https://pypi.org/project/uv/
     cd $path
     uv venv --python 3.14 --seed # cat .venv/pyvenv.cfg
     uv tool run jupyter lab # v4.4.9 : 99 packages
+    uv tool run --from jupyter-core jupyter
 
 ## scripts
 https://docs.astral.sh/uv/guides/scripts/

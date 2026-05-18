@@ -1,32 +1,51 @@
 <!-- TOC -->
 
 - [Static Site Generator](#static-site-generator)
-    - [Docusaurus - React](#docusaurus---react)
+  - [SSG](#ssg)
+  - [Astro](#astro)
+  - [More](#more)
 - [for Wiki](#for-wiki)
-    - [Sphinx - Python](#sphinx---python)
-        - [Themes](#themes)
-        - [Static Files](#static-files)
-        - [Table](#table)
-        - [Diagrams](#diagrams)
-    - [MkDocs - Python](#mkdocs---python)
-        - [mkdocs.yml](#mkdocsyml)
+  - [Sphinx - Python](#sphinx---python)
+    - [Themes](#themes)
+    - [Static Files](#static-files)
+    - [Table](#table)
+    - [Diagrams](#diagrams)
+  - [MkDocs - Python](#mkdocs---python)
+    - [mkdocs.yml](#mkdocsyml)
 - [for Blogs](#for-blogs)
-    - [Pelican - Python](#pelican---python)
+  - [Pelican - Python](#pelican---python)
 - [Cloudflare Pages](#cloudflare-pages)
 - [Github pages](#github-pages)
-    - [Github Actions - SSR](#github-actions---ssr)
-    - [Issue Blog](#issue-blog)
+  - [Github Actions - SSR](#github-actions---ssr)
+  - [Issue Blog](#issue-blog)
 - [Free Hosting](#free-hosting)
 - [Demos](#demos)
 
 <!-- /TOC -->
 
 # Static Site Generator
-- ISR (incremental static regeneration)
-- CSR(client-side rendering)
-- SSG (Static Site Generation) 
-- SSR (server-side rendering)
+- SSG (Static Site Generation)  | npm run build
+- CSR(client-side rendering) | browser does all building / Jira
+- SSR (server-side rendering) | cannot cache the page
+- ISR (incremental static regeneration) | Serve a cached static page, then update it in the background
 
+## SSG
+
+    npm run build
+    npm run serve # test locally
+
+    npm run start -- --host 0.0.0.0
+
+More: SSG_*.md
+
+## Astro
+- Astro 6 | March 10, 2026 | https://astro.build/blog/astro-6/
+  -  cf adapter : https://docs.astro.build/en/guides/integrations-guide/cloudflare/
+
+    cd project && npx astro --version
+
+
+## More
 https://github.com/myles/awesome-static-generators
 
 + Vite powered/Unused JavaScript: https://astro.build/  
@@ -35,14 +54,6 @@ https://github.com/myles/awesome-static-generators
 + Antora: multi repo into 1: https://docs.antora.org/antora/latest/
 + Jupyter: https://curvenote.com/docs/web/notebooks
 + RMarkdown: https://rmarkdown.rstudio.com/docs/reference/publish_site.html
-
-## Docusaurus - React
-- https://opensource.fb.com/projects/docusaurus/
-- https://docusaurus.io/docs/creating-pages
-- Docs Only: https://docusaurus.io/docs/docs-introduction#docs-only-mode
-- Blog Only: https://docusaurus.io/docs/blog#advanced-topics
-- Offline Search: https://docusaurus.io/docs/search#using-local-search
-- draw / mermaid: https://docusaurus.io/docs/markdown-features/diagrams
 
 # for Wiki
 ## Sphinx - Python

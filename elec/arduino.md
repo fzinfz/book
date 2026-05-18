@@ -2,10 +2,10 @@
 - [Pinout](#pinout)
 - [ESP32](#esp32)
 - [Uno](#uno)
-    - [Q](#q)
-    - [R3](#r3)
+  - [Q](#q)
+  - [R3](#r3)
 - [OLED](#oled)
-    - [IDE](#ide-1)
+  - [IDE](#ide-1)
 - [3D Case](#3d-case)
 
 # IDE
@@ -18,6 +18,9 @@ cd D:\Program Files\Arduino IDE\resources\app\lib\backend\resources
 
 # fix: Client.Timeout
 arduino-cli config set network.connection_timeout 600s
+
+# fix: following symlink ... cannot find the path specified
+arduino-cli config set directories.data TARGET_DIR
 ```
 
 # Pinout

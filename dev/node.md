@@ -1,9 +1,9 @@
 - [Versions](#versions)
 - [Install](#install)
 - [Node Package Manager](#node-package-manager)
-    - [fnm](#fnm)
-    - [volta](#volta)
-    - [nvm](#nvm)
+  - [fnm](#fnm)
+  - [volta](#volta)
+  - [nvm](#nvm)
 - [Frameworks](#frameworks)
 
 # Versions
@@ -36,6 +36,7 @@
 
 ## fnm
 
+    curl -fsSL https://fnm.vercel.app/install | bash
     fnm install --lts
 
     fnm env --use-on-cd --shell powershell | Out-String | Invoke-Expression # Windows

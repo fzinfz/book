@@ -8,7 +8,13 @@ https://hermes-agent.nousresearch.com/docs
 
     hermes dashboard --host 0.0.0.0 --port 9111 --no-open --insecure
 
+# OpenSquilla
+Token-Efficient: https://github.com/opensquilla/opensquilla#key-features
+- routes across four tiers (T0–T3) to the cheapest capable model
+
 # Compare
+OpenSquilla	OpenClaw	Hermes Agent : https://opensquilla.ai/#comparison
+
 
 | | [OpenClaw](https://github.com/openclaw/openclaw) | [NanoBot](https://github.com/HKUDS/nanobot) | [PicoClaw](https://github.com/sipeed/picoclaw) | [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | [NullClaw](https://github.com/nullclaw/nullclaw) |
 |---|---|---|---|---|---|

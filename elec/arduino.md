@@ -1,4 +1,5 @@
 - [IDE](#ide)
+- [cli](#cli)
 - [Pinout](#pinout)
 - [ESP32](#esp32)
 - [Uno](#uno)
@@ -20,8 +21,13 @@ cd D:\Program Files\Arduino IDE\resources\app\lib\backend\resources
 arduino-cli config set network.connection_timeout 600s
 
 # fix: following symlink ... cannot find the path specified
+arduino-cli config get directories.data
 arduino-cli config set directories.data TARGET_DIR
 ```
+
+# cli
+
+    arduino-cli board list
 
 # Pinout
 | Feature | GPIO (General-Purpose I/O) | PWM (Pulse Width Modulation) | ADC (Analog-to-Digital Converter) |

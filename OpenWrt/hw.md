@@ -5,6 +5,7 @@
 - [CN](#cn)
 - [OpenWrt One](#openwrt-one)
 - [GLiNet](#glinet)
+  - [Routers](#routers)
   - [VLAN](#vlan)
   - [Multi WAN](#multi-wan)
 
@@ -40,7 +41,7 @@ November 29, 2024: https://openwrt.org/#openwrt_one_router_officially_launched
 MT7981B / 2C 1.3GHz / 1G + 256MB / LAN: 2.5G + 1G : https://openwrt.org/toh/openwrt/one
 
 # GLiNet
-GL-MT6000 | eth1 + ( eth0 : lan1-5 )
+
 
     ls -lh /etc/oui-tertf/client.db
     /etc/config
@@ -51,6 +52,12 @@ Cloud Web: set firewall/lan subnet/ ; view clients
 - CN : https://cloud.gl-inet.cn
 - https://www.goodcloud.xyz
 - remote web/terminal : need pub ip? : https://docs.gl-inet.com/router/en/4/interface_guide/cloud/#remote-access-web-admin-panel
+
+## Routers
+GL-MT6000 | eth1 + ( eth0 : lan1-5 )
+
+GL-MT3000 | eth0 2.5G + eth1 1G
+- swap: /#/netport make eth0 lan -> luci , don't edit /etc/config/network directly!
 
 ## VLAN
 br-lan: rm physical, add br-VLANs.1

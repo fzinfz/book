@@ -60,15 +60,18 @@ https://access.redhat.com/sites/default/files/attachments/rh_ip_command_cheatshe
     systemctl restart networking # Debian
 
 ### VLAN-aware Bridge Mode
-https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-42/Layer-2/Ethernet-Bridging-VLANs/VLAN-aware-Bridge-Mode/
+PVE: if bridge-vlan-aware no
+- if vm/ct vlan => host nic.vid # conflict with br.vid
 
-    auto vmbr1 # PVE
-    iface vmbr1 inet manual
-            bridge-ports enp2s0
-            bridge-stp off
-            bridge-fd 0
-            bridge-vlan-aware yes
-            bridge-vids 2-4094
+        auto vmbr1
+        iface vmbr1 inet manual
+                bridge-ports enp2s0
+                bridge-stp off
+                bridge-fd 0
+                bridge-vlan-aware yes
+                bridge-vids 2-4094
+
+https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-516/Layer-2/Ethernet-Bridging-VLANs/VLAN-aware-Bridge-Mode/
 
 ## /etc/netplan/*.yaml
 - basic/bond/wireless/route/SR-IOV: https://netplan.io/examples

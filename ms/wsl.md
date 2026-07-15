@@ -1,6 +1,7 @@
 - [Install](#install)
   - [Mount Linux Partitions](#mount-linux-partitions)
   - [network - bridged to host](#network---bridged-to-host)
+- [WSLg](#wslg)
 
 # Install
 Windows 10 version 2004 and higher (Build 19041 and higher) or Windows 11: https://learn.microsoft.com/en-us/windows/wsl/install
@@ -33,3 +34,11 @@ install hyper-v + manager, start WSL linux, change vSwitch type
 
     ip addr flush dev eth0
     dhclient eth0
+
+# WSLg
+https://github.com/microsoft/wslg
+- GPU acceleration
+
+    wsl --list -v
+
+https://raw.githubusercontent.com/microsoft/wslg/refs/heads/main/docs/WSLg_ArchitectureOverview.png

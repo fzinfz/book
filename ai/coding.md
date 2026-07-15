@@ -1,18 +1,27 @@
 <!-- TOC -->
 
+- [IDE](#ide)
+  - [CN](#cn)
 - [USD](#usd)
-- [CN](#cn)
-  - [codebuddy](#codebuddy)
 - [API](#api)
   - [openrouter](#openrouter)
-  - [Grok](#grok)
 - [TTS](#tts)
   - [MiMo-V2-TTS](#mimo-v2-tts)
-- [Debug](#debug)
 - [Tools](#tools)
   - [Gemini CLI](#gemini-cli)
 
 <!-- /TOC -->
+
+# IDE
+## CN
+
+| 工具               | 出品方    | IDE     | ext   | free
+| ------------------ | --------- | ---      | ---    | ---
+| 通义灵码 (Qoder CN)​ | 阿里云    | +Quest    | full  | 2week pro
+| CodeBuddy​          | 腾讯云     | +Agents  | -     | manual/daily
+| Trae（国内版）​      | 字节跳动   | +SOLO    | full  
+| 文心快码 Comate     | 百度       | -        | full
+| CodeGeeX           | 智谱 AI     | -        | full
 
 # USD
 Price | Site | 1M tokens
@@ -23,44 +32,21 @@ Price | Site | 1M tokens
 0/8/20/200 | https://chatgpt.com/pricing/
 0/20/60/200 | https://cursor.com/pricing
 0/15/30 | https://windsurf.com/pricing
-0/20/60/% | https://qoder.com/pricing | IDE
-trial/PAYG | https://www.alibabacloud.com/help/en/model-studio/models#8e453767fbkka | `Qwen-Coder`
 0/10 | https://www.trae.ai/pricing
 0/20 | https://replit.com/pricing | 
-0/PAYG | https://www.codebuddy.com/pricing | IDE
 0/PAYG | https://docs.x.ai/docs/models | API
 0/17 | https://www.claude.com/pricing | non-CN
 20+ | https://www.augmentcode.com/pricing
-
-# CN
-Vendor | Site | - | Price
---- | --- | --- | ---
-tx | https://www.codebuddy.cn/pricing/ | Web / IDE / [WorkBuddy](https://cloud.tencent.com/developer/article/2635686) | 0/58
-ali 通义灵码 | https://lingma.aliyun.com/pricing | IDE
-字节 豆包 MarsCode | https://www.trae.cn/plugin | IDE
-字节 | https://www.volcengine.com/activity/codingplan | | 40/200
-百度 文心快码 | https://comate.baidu.com/zh/pricing | | 0/100
-kimi | https://www.kimi.com/membership/pricing | | 49/99/199/699
-
-## codebuddy
-- https://www.codebuddy.cn/profile/usage
-- 
 
 # API
 ## openrouter
 - https://openrouter.ai/openrouter/free
 - https://openrouter.ai/openrouter/auto
 
-## Grok
-- Demo: https://marketplace.visualstudio.com/items?itemName=ErikKralj.vscode-grok
-- Cost calculator: https://x.ai/api
-
 # TTS
 ## MiMo-V2-TTS
 https://platform.xiaomimimo.com/#/docs/news/v2-tts-release
 
-# Debug
-https://x.ai/news/prompt-ide
 
 # Tools
 | Feature / Tool | **Cline** | **OpenCode** | **Kilocode** | **OpenClaw** | **Blackbox AI** |

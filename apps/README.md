@@ -26,6 +26,10 @@
 <!-- /TOC -->
 
 # Screen sharing
+- host | FreeBSD	Linux	macOS	Windows: https://docs.lizardbyte.dev/projects/sunshine/latest/?lng=zh-CN
+- client: https://moonlight-stream.org/
+    - qt: https://github.com/moonlight-stream/moonlight-qt/releases
+
 |Type|Site|Server|Client|Management|
 |---|---|---|---|---|
 |OSS|https://deskreen.com/|win/mac/linux|web|ViewOnly|
@@ -99,8 +103,9 @@ http://instapush.im/
 # IoT
 https://www.xively.com/
 
-# Taobao
-http://pt42.cn/taobaobasket_index.htm
+# Music
+https://github.com/taurusxin/ncmdump
+- 网易云音乐 3.0 之后的某些版本，下载的 ncm 文件会出现不内置歌曲专辑的封面图片
 
 # Sandbox
 

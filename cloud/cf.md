@@ -1,3 +1,4 @@
+- [AI](#ai)
 - [Network ports](#network-ports)
 - [Rules](#rules)
 - [SSL/TLS](#ssltls)
@@ -18,6 +19,10 @@
   - [Durable Objects - Workers Paid plan](#durable-objects---workers-paid-plan)
   - [Queues - Workers Paid plan](#queues---workers-paid-plan)
 - [Paid](#paid)
+- [Community](#community)
+
+# AI
+https://developers.cloudflare.com/agent-setup/prompt.md
 
 # Network ports
 HTTP: 80 8080 | No caching: 8880 2052 2082 2086 2095  

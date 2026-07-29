@@ -1,5 +1,9 @@
 - [Versions](#versions)
 - [Install](#install)
+- [Daemonize](#daemonize)
+  - [pm2](#pm2)
+    - [config](#config)
+  - [forever](#forever)
 - [Node Package Manager](#node-package-manager)
   - [fnm](#fnm)
   - [volta](#volta)
@@ -17,6 +21,39 @@
 # Install
 
     curl -qL https://www.npmjs.com/install.sh | sh
+
+# Daemonize
+## pm2
+
+    npm install pm2@latest -g
+    pm2 start src/server.js --name my-app
+    pm2 start npm --name my-app -- run dev
+    pm2 status
+
+    pm2 restart {id} --name new-name # rename
+
+    pm2 startup # systemctl status pm2-root
+    pm2 save    # make running persistent => ~/.pm2/dump.pm2
+    
+### config
+https://pm2.keymetrics.io/docs/usage/application-declaration/
+
+    pm2 init simple 
+
+        module.exports = {
+        apps : [{
+            name   : "app1",
+            script : "./app.js"
+        }]
+        }
+
+## forever
+
+    npm install -g forever
+    forever start -c "node server.js" .
+    forever list
+
+    @reboot /usr/local/bin/forever start /path/to/app.js # crontab
 
 # Node Package Manager
 
@@ -54,7 +91,6 @@ https://volta.sh/
 
 ## nvm
 https://github.com/nvm-sh/nvm
-
 
 # Frameworks
 

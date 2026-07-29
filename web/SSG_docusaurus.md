@@ -1,7 +1,16 @@
+- [cli](#cli)
 - [classic template](#classic-template)
 - [Docs](#docs)
 - [Versions](#versions)
 
+# cli
+https://docusaurus.io/docs/cli
+
+- start : Webpack Dev Server
+
+    npm run start -- --host 0.0.0.0 # dev/HMR , no: anchor links / search index
+    npm run build && npm run serve  # prod
+    docusaurus deploy # build + git push
 
 # classic template
 

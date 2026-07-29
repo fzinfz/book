@@ -15,7 +15,7 @@ https://developers.cloudflare.com/workers/languages/
 
 ## py
 https://developers.cloudflare.com/workers/languages/python/
-- beta @ 2026 March
+- beta @ 2026 June
 
 ## js
 https://developers.cloudflare.com/workers/tutorials/build-a-qr-code-generator/

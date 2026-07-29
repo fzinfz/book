@@ -1,5 +1,6 @@
 <!-- TOC -->
 
+- [Terminology](#terminology)
 - [HAProxy Health Check](#haproxy-health-check)
 - [Squid - caching HTTP, HTTPS, FTP, and more](#squid---caching-http-https-ftp-and-more)
 - [Debugging](#debugging)
@@ -10,6 +11,14 @@
   - [Enhanced Link Attribution](#enhanced-link-attribution)
 
 <!-- /TOC -->
+
+# Terminology
+- SSG (Static Site Generation)  | npm run build / More: ./SSG*.md
+- CSR (client-side rendering) | browser does all building / Jira
+- SSR (server-side rendering) | cannot cache the page
+- ISR (incremental static regeneration) | Serve a cached static page, then update it in the background
+  
+
 
 # HAProxy Health Check
 https://www.haproxy.com/documentation/aloha/7-0/haproxy/healthchecks/#checking-a-http-service

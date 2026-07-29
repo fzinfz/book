@@ -3,6 +3,8 @@
 - [Tools](#tools)
 - [Search Engines](#search-engines)
 - [Linux](#linux)
+- [File Transfer](#file-transfer)
+  - [jQuery-File-Upload](#jquery-file-upload)
 
 <!-- /TOC -->
 
@@ -22,3 +24,9 @@ https://github.com/edoardottt/awesome-hacker-search-engines
 # Linux
 - cron explain: https://crontab.guru/
 - https://explainshell.com/
+
+# File Transfer
+## jQuery-File-Upload
+demo: https://blueimp.github.io/jQuery-File-Upload/
+
+    npm install blueimp-file-upload

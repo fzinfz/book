@@ -13,6 +13,8 @@ exclude_docs: |
     /.mkdocs/
     /dev/ocaml.md
     /dev/j2ee.md
+    appendix/
+    archive/
 
 nav:
     - Intro: README.md

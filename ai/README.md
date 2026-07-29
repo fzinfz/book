@@ -1,9 +1,16 @@
 - [Model Ranking](#model-ranking)
+- [API](#api)
+  - [openrouter](#openrouter)
 - [Concepts](#concepts)
 - [Links](#links)
 
 # Model Ranking
 https://openrouter.ai/rankings
+
+# API
+## openrouter
+- https://openrouter.ai/openrouter/free
+- https://openrouter.ai/openrouter/auto
 
 # Concepts
 - MCP (Model Context Protocol)

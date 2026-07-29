@@ -1,4 +1,6 @@
-
+- [mix](#mix)
+  - [tokscale](#tokscale)
+- [opencode](#opencode)
 
 # mix
 ## tokscale

@@ -1,4 +1,4 @@
-echo [Tip] pip install --upgrade mkdocs
+python3 --version
 mkdocs --version
 echo
 

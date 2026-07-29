@@ -1,26 +1,26 @@
 <!-- TOC -->
 
 - [Screen sharing](#screen-sharing)
-    - [Shell](#shell)
+  - [Shell](#shell)
 - [Terminal](#terminal)
-    - [Windows](#windows)
+  - [Windows](#windows)
 - [KVM switch](#kvm-switch)
-- [File Transfer](#file-transfer)
 - [Note](#note)
-    - [NextCloud](#nextcloud)
+  - [NextCloud](#nextcloud)
 - [Sync](#sync)
-    - [ResilioSync/BTSync](#resiliosyncbtsync)
+  - [ResilioSync/BTSync](#resiliosyncbtsync)
 - [GPU](#gpu)
-    - [OpenCL](#opencl)
+  - [OpenCL](#opencl)
 - [bench](#bench)
-    - [net](#net)
+  - [net](#net)
 - [DSM](#dsm)
 - [Security](#security)
-    - [Password Managment](#password-managment)
-        - [Bitwarden](#bitwarden)
+  - [Password Managment](#password-managment)
+    - [Bitwarden](#bitwarden)
 - [Instant Notifications](#instant-notifications)
 - [IoT](#iot)
-- [Taobao](#taobao)
+- [Music](#music)
+- [Photo](#photo)
 - [Sandbox](#sandbox)
 
 <!-- /TOC -->
@@ -50,9 +50,6 @@ https://github.com/debauchee/barrier/
 Barrier was forked from Symless's Synergy 1.9 codebase.
 
 h/w: pikvm
-
-# File Transfer
-https://github.com/blueimp/jQuery-File-Upload  
 
 # Note
 ## NextCloud
@@ -106,6 +103,10 @@ https://www.xively.com/
 # Music
 https://github.com/taurusxin/ncmdump
 - 网易云音乐 3.0 之后的某些版本，下载的 ncm 文件会出现不内置歌曲专辑的封面图片
+
+
+# Photo
+photo editing, and page layout. Free for individuals | https://www.affinity.studio/
 
 # Sandbox
 

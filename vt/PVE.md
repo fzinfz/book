@@ -7,12 +7,12 @@
 - [Storage](#storage)
 - [nfs](#nfs)
 - [Disk](#disk)
-    - [LVM-thin](#lvm-thin)
-    - [import](#import)
-    - [raw disk map](#raw-disk-map)
+  - [LVM-thin](#lvm-thin)
+  - [import](#import)
+  - [raw disk map](#raw-disk-map)
 - [PCI Passthrough](#pci-passthrough)
-    - [GPU](#gpu)
-    - [SR-IOV](#sr-iov)
+  - [GPU](#gpu)
+  - [SR-IOV](#sr-iov)
 - [NUMA](#numa)
 - [Scripts](#scripts)
 
@@ -78,7 +78,8 @@ grep nfs /proc/mount
     lvs | grep -E 'LV|snap_' # snapshot
 
 ## import
-qm disk import 100 x.img local-lvm # webUI: add disk & boot order
+
+    qm disk import 100 x.img/qcow2 local-lvm # webUI: add disk & boot order
 
 ## raw disk map
 https://pve.proxmox.com/wiki/Passthrough_Physical_Disk_to_Virtual_Machine_(VM)

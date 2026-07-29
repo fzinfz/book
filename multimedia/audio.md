@@ -1,25 +1,31 @@
 <!-- TOC -->
 
+- [TTS AI](#tts-ai)
+  - [MiMo-V2-TTS](#mimo-v2-tts)
 - [Speech recognition](#speech-recognition)
-    - [ML - OpenAI](#ml---openai)
-    - [Azure](#azure)
+  - [ML - OpenAI](#ml---openai)
+  - [Azure](#azure)
 - [Text To Speech](#text-to-speech)
-    - [Microsoft](#microsoft)
-    - [Bing](#bing)
-    - [Ali](#ali)
-    - [Google](#google)
-    - [AWS](#aws)
-    - [IBM](#ibm)
-    - [Xunfei](#xunfei)
-    - [Tencent](#tencent)
-    - [Baidu](#baidu)
-    - [Offline](#offline)
+  - [Microsoft](#microsoft)
+  - [Bing](#bing)
+  - [Ali](#ali)
+  - [Google](#google)
+  - [AWS](#aws)
+  - [IBM](#ibm)
+  - [Xunfei](#xunfei)
+  - [Tencent](#tencent)
+  - [Baidu](#baidu)
+  - [Offline](#offline)
 - [Software](#software)
 - [Music](#music)
-    - [Apps](#apps)
-    - [Basic](#basic)
+  - [Apps](#apps)
+  - [Basic](#basic)
 
 <!-- /TOC -->
+
+# TTS AI
+## MiMo-V2-TTS
+https://platform.xiaomimimo.com/#/docs/news/v2-tts-release
 
 # Speech recognition
 https://github.com/Uberi/speech_recognition

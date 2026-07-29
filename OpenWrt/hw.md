@@ -19,7 +19,6 @@ https://wikidevi.wi-cat.ru/MediaTek#ARM
     - MT7531AE: 2.5Gbps / SerDes interface
     - MT7531BE: CPU port / RGMII (Reduced Gigabit Media Independent Interface)
 
-
 MT7981B ds: https://one.openwrt.org/hardware/MT7981B_Wi-Fi6_Platform_Datasheet_Open_V1.0.pdf
 
 # CN
@@ -41,7 +40,6 @@ November 29, 2024: https://openwrt.org/#openwrt_one_router_officially_launched
 MT7981B / 2C 1.3GHz / 1G + 256MB / LAN: 2.5G + 1G : https://openwrt.org/toh/openwrt/one
 
 # GLiNet
-
 
     ls -lh /etc/oui-tertf/client.db
     /etc/config

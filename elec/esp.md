@@ -1,9 +1,9 @@
 
 # esptool
 ```
-uv pip install esptool
+uv pip install esptool # D:\github\scripts\elec\
 
-esptool --chip esp32c3 --port COM4 chip_id
+esptool --chip esp32c3 --port COM4 chip-id
 
     esptool.py v4.8.1
     Serial port COM4

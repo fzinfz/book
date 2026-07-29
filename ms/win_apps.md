@@ -1,6 +1,7 @@
 - [installer](#installer)
 - [Scoop](#scoop)
-- [3rd-party](#3rd-party)
+- [3rd-party win-only](#3rd-party-win-only)
+  - [du](#du)
 
 # installer
 
@@ -29,5 +30,8 @@ iex "& {$(irm get.scoop.sh -Proxy 'http://192.168.88.72:6081')} -Proxy 'http://1
 
 ```
 
-# 3rd-party
+# 3rd-party win-only
+cross-platform: https://notes.ferro.pro/apps/
+
+## du
 - treesize x64 / sum by .ext / icons by files size : https://diskanalyzer.com/

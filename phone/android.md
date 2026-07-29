@@ -1,17 +1,17 @@
 <!-- TOC -->
 
 - [adb](#adb)
-    - [Wifi](#wifi)
-    - [devices](#devices)
-    - [Data Transfer](#data-transfer)
-    - [Debug](#debug)
+  - [Wifi](#wifi)
+  - [devices](#devices)
+  - [Data Transfer](#data-transfer)
+  - [Debug](#debug)
 - [fastboot](#fastboot)
-    - [twrp](#twrp)
+  - [twrp](#twrp)
 - [Apps](#apps)
-    - [SSH Button](#ssh-button)
+  - [SSH Button](#ssh-button)
 - [Automation](#automation)
-    - [selendroid - JAVA](#selendroid---java)
-    - [appium - nodejs](#appium---nodejs)
+  - [selendroid - JAVA](#selendroid---java)
+  - [appium - nodejs](#appium---nodejs)
 
 <!-- /TOC -->
 
@@ -57,6 +57,9 @@ Android 10 (API level 29)- | https://developer.android.com/tools/adb#wireless | 
     # Upload
     adb push --sync newer.file $remote/   # file
     adb push . $remote/NewFolder          # folder
+
+    # flutter apk
+    cd [project] && flutter install
 
 ## Debug
 https://developer.android.com/studio/command-line/dumpsys.html#meminfo

@@ -1,5 +1,6 @@
 <!-- TOC -->
 
+- [local](#local)
 - [Free Hosting](#free-hosting)
 - [Cloudflare Pages](#cloudflare-pages)
   - [Worker](#worker)
@@ -11,6 +12,10 @@
 - [CN](#cn)
 
 <!-- /TOC -->
+
+# local
+
+    npx http-server  -a 0.0.0.0 -p 8008
 
 # Free Hosting
 |Free|Storage|month|

@@ -11,10 +11,10 @@ exclude_docs: |
     *.sh
     /SUMMARY.md
     /.mkdocs/
-    /dev/ocaml.md
-    /dev/j2ee.md
-    appendix/
-    archive/
+
+not_in_nav: |    
+    /appendix/
+    /archive/
 
 nav:
     - Intro: README.md

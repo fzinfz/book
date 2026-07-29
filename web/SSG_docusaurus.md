@@ -1,9 +1,17 @@
-- [cli](#cli)
+- [create](#create)
+- [start](#start)
 - [classic template](#classic-template)
 - [Docs](#docs)
 - [Versions](#versions)
 
-# cli
+# create
+
+    npx create-docusaurus@latest [project]
+    # will ask template: classic / git url / local
+
+    npx create-docusaurus@latest [project] classic --typescript
+
+# start
 https://docusaurus.io/docs/cli
 
 - start : Webpack Dev Server
@@ -13,16 +21,12 @@ https://docusaurus.io/docs/cli
     docusaurus deploy # build + git push
 
 # classic template
-
-    npx create-docusaurus@latest "" classic --typescript
-
 https://docusaurus.io/docs/installation#scaffold-project-website
 - standard documentation, 
 - a blog
 - custom pages
 - CSS framework (with dark mode support)
 
-   
 # Docs
 
 - https://opensource.fb.com/projects/docusaurus/

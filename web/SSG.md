@@ -21,6 +21,16 @@
 + Jupyter: https://curvenote.com/docs/web/notebooks
 + RMarkdown: https://rmarkdown.rstudio.com/docs/reference/publish_site.html
 
+    echo -e '# Heading \n contents' > index.md
+
+    npx @pruddiman/mdmirror ./ --host 0.0.0.0 --port 8008 # sidebar + search
+
+    npm i -g docsify-cli --ignore-scripts
+    docsify init # + README.md & index.html(cdn js/css)
+    docsify serve ./ --host 0.0.0.0 --port 8008
+
+    npm install @11ty/eleventy -g
+    npx @11ty/eleventy --serve --port=8008 # localhost , cli no --host
 
 ## VuePress
 https://vuepress.vuejs.org/guide/getting-started.html

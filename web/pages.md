@@ -15,7 +15,8 @@
 
 # local
 
-    npx http-server  -a 0.0.0.0 -p 8008
+    caddy file-server --browse --listen :8008 # text/plain
+    npx http-server -a 0.0.0.0 -p 8008        # download
 
 # Free Hosting
 |Free|Storage|month|

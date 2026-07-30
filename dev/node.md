@@ -27,7 +27,7 @@
 
     npm install pm2@latest -g
     pm2 start src/server.js --name my-app
-    pm2 start npm --name my-app -- run dev
+    pm2 start npm --name ${PWD##*/} -- run dev
     pm2 status
 
     pm2 restart {id} --name new-name # rename

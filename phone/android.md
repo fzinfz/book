@@ -12,6 +12,7 @@
 - [Automation](#automation)
   - [selendroid - JAVA](#selendroid---java)
   - [appium - nodejs](#appium---nodejs)
+- [emulator](#emulator)
 
 <!-- /TOC -->
 
@@ -91,3 +92,8 @@ http://selendroid.io/
 ## appium - nodejs
 http://appium.io/  
 https://github.com/appium/sample-code/tree/master/sample-code/examples
+
+# emulator
+https://developer.android.com/studio/run/emulator
+
+    emulator -accel-check

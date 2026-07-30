@@ -1,18 +1,25 @@
 <!-- TOC -->
 
+- [Tooling Setup](#tooling-setup)
 - [Versions](#versions)
 - [Profile](#profile)
 - [Servlet](#servlet)
 - [EJB](#ejb)
 - [application servers](#application-servers)
-    - [Open Source](#open-source)
+	- [Open Source](#open-source)
 - [J2EE tutorial](#j2ee-tutorial)
 - [glassfish](#glassfish)
 - [IDE](#ide)
-    - [IBM Rational Application Developer](#ibm-rational-application-developer)
-    - [Eclipse](#eclipse)
+	- [IBM Rational Application Developer](#ibm-rational-application-developer)
+	- [Eclipse](#eclipse)
 
 <!-- /TOC -->
+
+# Tooling Setup
+https://developer.ibm.com/wasdev/docs/developing-applications-wdt-liberty-profile/  
+Help > Eclipse Marketplace… and search for "WebSphere Developer Tools"
+
+https://hub.docker.com/_/websphere-liberty ( windows & linux share same binary)
 
 # Versions
 |Release|Year|[Major Version](https://stackoverflow.com/questions/9170832/list-of-java-class-file-format-major-version-numbers)|

@@ -11,10 +11,10 @@ exclude_docs: |
     *.sh
     /SUMMARY.md
     /.mkdocs/
-
-not_in_nav: |    
     /appendix/
     /archive/
+
+# not_in_nav: |   # not working because "*" in `nav` , try https://lukasgeiter.github.io/mkdocs-awesome-nav/
 
 nav:
     - Intro: README.md

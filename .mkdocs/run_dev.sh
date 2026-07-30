@@ -1,4 +1,2 @@
-./pre.sh
-mkdocs serve --clean -a 0.0.0.0:83
-
-echo mkdocs v1 discontinued, forked by https://github.com/orgs/ProperDocs/discussions/33
+. ./pre.sh
+mkdocs serve --clean -a 0.0.0.0:83 # OSError: [Errno 40] Too many levels of symbolic links

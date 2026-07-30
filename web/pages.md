@@ -16,7 +16,9 @@
 # local
 
     caddy file-server --browse --listen :8008 # text/plain
+
     npx http-server -a 0.0.0.0 -p 8008        # download
+    pm2 start npx --name ${PWD##*/} -- http-server  -a 0.0.0.0 -p 8008
 
 # Free Hosting
 |Free|Storage|month|

@@ -4,6 +4,11 @@ site_url: https://notes.ferro.pro/
 repo_url: https://github.com/fzinfz/book
 edit_uri: blob/master/
 
+theme:
+    name: mkdocs
+    custom_dir: custom_theme/
+    analytics: {gtag: 'G-9ZKRC3777Y'}
+
 exclude_docs: |    
     .*
     *.rst
@@ -11,10 +16,7 @@ exclude_docs: |
     *.sh
     /SUMMARY.md
     /.mkdocs/
-    /appendix/
-    /archive/
-
-# not_in_nav: |   # not working because "*" in `nav` , try https://lukasgeiter.github.io/mkdocs-awesome-nav/
+    /.properdocs/
 
 nav:
     - Intro: README.md
@@ -33,10 +35,10 @@ nav:
     - Dev: dev/
     - AI: ai/
 
-theme:
-    name: mkdocs
-    custom_dir: custom_theme/
-    analytics: {gtag: 'G-9ZKRC3777Y'}
+# not working because "*" in `nav` , try https://lukasgeiter.github.io/mkdocs-awesome-nav/
+not_in_nav: |   
+    /appendix/
+    /archive/
 
 validation:
   nav:

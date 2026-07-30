@@ -1,0 +1,16 @@
+site_name: My Docs
+
+theme:
+    name: mkdocs
+    analytics: {gtag: 'G-9ZKRC3777Y'}
+
+exclude_docs: |    
+    .*
+    *.rst
+    *.txt
+    *.sh
+    /SUMMARY.md
+    /.mkdocs/
+    /.properdocs/
+    /appendix/
+    /archive/

@@ -1,0 +1,2 @@
+properdocs<2 
+properdocs-theme-mkdocs

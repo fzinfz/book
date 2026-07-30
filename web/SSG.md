@@ -3,6 +3,7 @@
   - [VitePress](#vitepress)
   - [MkDocs - Python](#mkdocs---python)
     - [mkdocs.yml](#mkdocsyml)
+  - [properdocs = MkDocs v1](#properdocs--mkdocs-v1)
 - [for Blogs](#for-blogs)
   - [Pelican - Python](#pelican---python)
 - [for Wiki](#for-wiki)
@@ -53,6 +54,14 @@ https://vitepress.dev/guide/getting-started
 - https://github.com/mkdocs/mkdocs/blob/master/mkdocs.yml
 - https://github.com/mkdocs/mkdocs/blob/master/mkdocs/tests/integration/complicated_config/mkdocs.yml
 - https://gitlab.liris.cnrs.fr/pagoda/tools/mkdocs_template/-/blob/develop/user_config/mkdocs.local.yml
+
+## properdocs = MkDocs v1
+
+    echo -e "properdocs<2 \nproperdocs-theme-mkdocs" > requirements.txt && pip3 install -r requirements.txt
+
+    echo "site_name: My Docs" > properdocs.yml
+    echo "# header" > docs/index.md
+    properdocs serve
 
 # for Blogs
 ## Pelican - Python

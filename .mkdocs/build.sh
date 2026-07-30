@@ -1,2 +1,3 @@
-./pre.sh
+. ./pre.sh
+
 mkdocs build

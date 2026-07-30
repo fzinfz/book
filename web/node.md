@@ -1,4 +1,3 @@
-- [Versions](#versions)
 - [Install](#install)
 - [Daemonize](#daemonize)
   - [pm2](#pm2)
@@ -9,14 +8,8 @@
   - [volta](#volta)
   - [nvm](#nvm)
 - [Frameworks](#frameworks)
+- [Versions](#versions)
 
-# Versions
-![](https://raw.githubusercontent.com/nodejs/Release/master/schedule.svg)
-
-| byGrok                   | npm v9 (~2022–2023)                  | npm v10 (~2023–2025)                       | npm v11 (~2025–2026) |
-|--------------------------|--------------------------------------|--------------------------------------------|--------------------------------------------|
-| Bundled with Node        | 18 / 19                              | 20 / 22                                    | 22+ / 24+                                  |
-| Minimum Node engines     | ≥14.17                               | ≥18.17 \|\| ≥20.5                          | ≥18 / ≥20 / ≥22 (stricter)                 |
 
 # Install
 
@@ -58,7 +51,7 @@ https://pm2.keymetrics.io/docs/usage/application-declaration/
 # Node Package Manager
 
 | byGrok 2026 | Language | Cross-platform | Auto-switch (.nvmrc/.node-version) | Speed / Shell startup | Per-project tools (npm/yarn/pnpm) | Best for                          | Popularity (approx.) |
-|-------------|----------|----------------|------------------------------------|-----------------------|------------------------------------|-----------------------------------|----------------------|
+|-------------|----------|----------------|-------------|-----------------------|-------------|------------|----------------------|
 | **nvm**     | Bash     | Yes (nvm-windows separate) | Yes                               | Slow (2-3s delay)    | No                                 | Beginners, traditional users     | Highest (~75k stars) |
 | **fnm**     | Rust     | Yes            | Yes (fastest)                     | Very fast (~instant) | No                                 | Speed + simplicity               | High                 |
 | **Volta**   | Rust     | Yes            | Yes (via package.json)            | Very fast            | Yes (pins npm/yarn/pnpm too)      | Teams, consistent tooling        | High                 |
@@ -100,3 +93,11 @@ https://github.com/nvm-sh/nvm
     vinext dev          # Hot Module Replacement, :3000
     vinext build        # Production build
     vinext deploy       # Build and deploy to Cloudflare Workers
+
+# Versions
+![](https://raw.githubusercontent.com/nodejs/Release/master/schedule.svg)
+
+| byGrok    | npm v9 (~2022–2023)                  | npm v10 (~2023–2025)                       | npm v11 (~2025–2026) |
+|-----------|---------------|---------------------|---------------------|
+| Bundled   | 18 / 19                              | 20 / 22                                    | 22+ / 24+                                  |
+| Minimum   | ≥14.17                               | ≥18.17 \|\| ≥20.5                          | ≥18 / ≥20 / ≥22 (stricter)                 |

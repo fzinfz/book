@@ -8,7 +8,6 @@ Contents
    :titlesonly:
    :glob:
    :maxdepth: 2
-   :includehidden:
 
    Intro <README.md>
    */*

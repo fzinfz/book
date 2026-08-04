@@ -8,6 +8,9 @@ SPHINXBUILD   ?= sphinx-build
 SOURCEDIR     = ..
 BUILDDIR      = _build
 
+# to build  _build/dirhtml : make dirhtml
+# Sphinx 9.1.0 tested | toctree : headers in files
+
 # Put it first so that "make" without argument is like "make help".
 help:
 	@$(SPHINXBUILD) -M help "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)

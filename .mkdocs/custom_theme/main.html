@@ -25,8 +25,19 @@ window.onload = function(){
     <a href="https://ferro.pro">Home</a>
 </p>
 <p>
-    <span>[VPS Ref] </span>
-    <a href="https://www.vultr.com/?ref=9912881-9J">Vultr Get $100</a>
+    Your IP: <span id="user-ip">loading...</span>
 </p>
 </div>
+
+<script>
+fetch('https://www.cloudflare.com/cdn-cgi/trace')
+    .then(function (r) { return r.text(); })
+    .then(function (t) {
+        var m = t.match(/ip=([^\n]+)/);
+        document.getElementById('user-ip').textContent = m ? m[1] : 'unknown';
+    })
+    .catch(function () {
+        document.getElementById('user-ip').textContent = 'unavailable';
+    });
+</script>
 {%- endblock %}

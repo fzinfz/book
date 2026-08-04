@@ -21,7 +21,9 @@
 - [IoT](#iot)
 - [Music](#music)
 - [Photo](#photo)
-- [Sandbox](#sandbox)
+- [sys](#sys)
+  - [Sandbox](#sandbox)
+  - [Glances - A top/htop alternative - Python](#glances---a-tophtop-alternative---python)
 
 <!-- /TOC -->
 
@@ -108,6 +110,12 @@ https://github.com/taurusxin/ncmdump
 # Photo
 photo editing, and page layout. Free for individuals | https://www.affinity.studio/
 
-# Sandbox
+# sys
+## Sandbox
 
 \??\%SystemDrive%\Sandbox\%USER%\%SANDBOX%
+
+## Glances - A top/htop alternative - Python
+https://github.com/nicolargo/glances  
+
+    pip install glances[action,browser,cloud,cpuinfo,chart,docker,export,folders,gpu,ip,raid,snmp,web,wifi]

@@ -1,11 +1,12 @@
-<!-- TOC -->
-
+- [supervisord](#supervisord)
 - [NFS](#nfs)
-    - [Server](#server)
-    - [NFS performance monitoring and tuning](#nfs-performance-monitoring-and-tuning)
-    - [client](#client)
+  - [Server](#server)
+  - [NFS performance monitoring and tuning](#nfs-performance-monitoring-and-tuning)
+  - [client](#client)
+- [samba](#samba)
 
-<!-- /TOC -->
+# supervisord
+http://supervisord.org/running.html
 
 # NFS
 ## Server
@@ -35,3 +36,6 @@ http://www.nfsv4bat.org/Documents/ConnectAThon/2013/NewGenerationofTesting-v2.pd
 
     # /etc/fstab
     NFS_server:/    /data nfs rsize=8192,wsize=8192,timeo=14,intr    
+
+# samba
+https://wiki.samba.org/index.php/Setting_up_Samba_as_an_NT4_PDC_(Quick_Start)

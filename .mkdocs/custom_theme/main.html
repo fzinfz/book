@@ -9,7 +9,9 @@
 {%- block extrahead %}
 <script>
 window.onload = function(){
-    $('a[href^="http"]').attr('target', '_blank');
+    document.querySelectorAll('a[href^="http"]').forEach(function (el) {
+        el.setAttribute('target', '_blank');
+    });
   };      
 </script>
 {% endblock %}

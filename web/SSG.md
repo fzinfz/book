@@ -1,5 +1,6 @@
 - [SSG](#ssg)
   - [VuePress](#vuepress)
+    - [theme hope](#theme-hope)
   - [VitePress](#vitepress)
   - [MkDocs - Python](#mkdocs---python)
     - [mkdocs.yml](#mkdocsyml)
@@ -44,6 +45,38 @@ https://vuepress.vuejs.org/guide/getting-started.html
       },
     }),
 
+### theme hope
+auto sidebar & search when dev: https://theme-hope.vuejs.press/guide/layout/sidebar.html#grouping-and-
+
+    // .vuepress/config.ts
+    import { viteBundler } from "@vuepress/bundler-vite" # then same above
+
+    // .vuepress/theme.ts
+
+    pageInfo: false,  // will hide : author / page-reading-time-info
+
+    plugins: {
+      comment: false,
+
+    sidebar: {
+    "/": [
+      {
+        text: "",            // Leave blank so it acts purely as a structural wrapper
+        icon: "",            // Optional icon
+        collapsible: false,  // Disables collapsing globally for all auto-generated groups
+        children: "structure", // Automatically builds the sidebar from your directory
+      },
+      ],
+    },
+
+
+    # .vuepress/styles/palette.scss
+    /* 桌面端侧边栏宽度（默认 20rem） */
+    $sidebar-width: 12rem;
+
+    /* 移动端侧边栏宽度（默认是 20rem × 0.82） */
+    $sidebar-mobile-width: 10rem;
+
 ## VitePress
 https://github.com/vuejs/vitepress
 
@@ -57,7 +90,8 @@ https://vitepress.dev/guide/getting-started
 
 ## properdocs = MkDocs v1
 
-    echo -e "properdocs<2 \nproperdocs-theme-mkdocs" > requirements.txt && pip3 install -r requirements.txt
+    echo 'properdocs<2 properdocs-theme-mkdocs' | sed "s/ /\n/g" > requirements.txt
+    pip3 install -r requirements.txt
 
     echo "site_name: My Docs" > properdocs.yml
     echo "# header" > docs/index.md

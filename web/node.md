@@ -19,14 +19,15 @@
 ## pm2
 
     npm install pm2@latest -g
-    pm2 start src/server.js --name my-app
-    pm2 start npm --name ${PWD##*/} -- run dev
+    pm2 start src/server.js --name ${PWD##*/}
+    pm2 start npm --name ${PWD##*/} -- run dev -- --port 8000
     pm2 status
 
     pm2 restart {id} --name new-name # rename
 
     pm2 startup # systemctl status pm2-root
     pm2 save    # make running persistent => ~/.pm2/dump.pm2
+    systemctl restart pm2-root
     
 ### config
 https://pm2.keymetrics.io/docs/usage/application-declaration/

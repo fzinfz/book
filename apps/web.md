@@ -5,6 +5,7 @@
 - [Linux](#linux)
 - [File Transfer](#file-transfer)
   - [jQuery-File-Upload](#jquery-file-upload)
+- [webhook - go](#webhook---go)
 
 <!-- /TOC -->
 
@@ -30,3 +31,13 @@ https://github.com/edoardottt/awesome-hacker-search-engines
 demo: https://blueimp.github.io/jQuery-File-Upload/
 
     npm install blueimp-file-upload
+
+# webhook - go
+https://github.com/adnanh/webhook
+
+    - id: redeploy-webhook
+      execute-command: "/var/scripts/redeploy.sh"
+      command-working-directory: "/var/webhook"
+
+    webhook -hooks hooks.json/.yaml -verbose
+    # http://yourserver:9000/hooks/redeploy-webhook

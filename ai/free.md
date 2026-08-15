@@ -17,7 +17,8 @@ https://openrouter.ai/openrouter/free
 
 # gemini
 https://ai.google.dev/gemini-api/docs/pricing
-
+- certain models, search `Free of charge`
+  
 # copilot
 https://github.com/features/copilot/plans
 

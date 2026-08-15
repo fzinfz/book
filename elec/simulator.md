@@ -1,11 +1,45 @@
-- [Simulation Program](#simulation-program)
+- [Online Examples](#online-examples)
+- [wokwi - Online + VSCode](#wokwi---online--vscode)
+- [velxio - Online + node+py](#velxio---online--nodepy)
+  - [docker](#docker)
+- [VioraEDA - cpp](#vioraeda---cpp)
+- [Online](#online)
+- [Legacy](#legacy)
 - [Falstad - HTML5/JAVA](#falstad---html5java)
 - [Qucs-S - Qt](#qucs-s---qt)
 - [Micro-Cap - Windows](#micro-cap---windows)
 
+# Online Examples
+- https://velxio.dev/examples/
+- https://wokwi.com/experimental/megasearch
+- https://app.cirkitdesigner.com/search-projects
+  
+# wokwi - Online + VSCode
+- https://wokwi.com/pricing
+- https://docs.wokwi.com/vscode/getting-started
 
-# Simulation Program
-Free: https://en.wikipedia.org/wiki/List_of_free_electronics_circuit_simulators  
+# velxio - Online + node+py
+https://github.com/davidmonterocrespo24/velxio#supported-boards
+-  48+ interactive components / 19 boards · 5 CPU architectures @2026 Aug
+
+## docker
+https://github.com/davidmonterocrespo24/velxio/blob/master/docker-compose.yml
+
+# VioraEDA - cpp
+https://github.com/Janadasroor/VioraEDA
+- Ubuntu 24.04+ | Windows and macOS support is planned. 
+
+# Online
+- https://www.schematik.io
+  - beta free
+- https://codey.online/#pricing
+  - 5 AI messages per day
+- https://www.blueprint.io/pricing
+  - 10 design credits per week
+
+# Legacy
+- Free: https://en.wikipedia.org/wiki/List_of_free_electronics_circuit_simulators  
+- Spice: https://github.com/topics/spice-simulator?o=desc&s=updated
 
 Non-free: Multisim/Matlab
 

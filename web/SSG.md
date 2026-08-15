@@ -1,6 +1,4 @@
 - [SSG](#ssg)
-  - [VuePress](#vuepress)
-    - [theme hope](#theme-hope)
   - [VitePress](#vitepress)
   - [MkDocs - Python](#mkdocs---python)
     - [mkdocs.yml](#mkdocsyml)
@@ -33,49 +31,6 @@
 
     npm install @11ty/eleventy -g
     npx @11ty/eleventy --serve --port=8008 # localhost , cli no --host
-
-## VuePress
-https://vuepress.vuejs.org/guide/getting-started.html
-
-    bundler: viteBundler({
-      viteOptions: {
-        server: {
-          allowedHosts: true,
-        },
-      },
-    }),
-
-### theme hope
-auto sidebar & search when dev: https://theme-hope.vuejs.press/guide/layout/sidebar.html#grouping-and-
-
-    // .vuepress/config.ts
-    import { viteBundler } from "@vuepress/bundler-vite" # then same above
-
-    // .vuepress/theme.ts
-
-    pageInfo: false,  // will hide : author / page-reading-time-info
-
-    plugins: {
-      comment: false,
-
-    sidebar: {
-    "/": [
-      {
-        text: "",            // Leave blank so it acts purely as a structural wrapper
-        icon: "",            // Optional icon
-        collapsible: false,  // Disables collapsing globally for all auto-generated groups
-        children: "structure", // Automatically builds the sidebar from your directory
-      },
-      ],
-    },
-
-
-    # .vuepress/styles/palette.scss
-    /* 桌面端侧边栏宽度（默认 20rem） */
-    $sidebar-width: 12rem;
-
-    /* 移动端侧边栏宽度（默认是 20rem × 0.82） */
-    $sidebar-mobile-width: 10rem;
 
 ## VitePress
 https://github.com/vuejs/vitepress

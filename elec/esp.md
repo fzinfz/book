@@ -1,6 +1,21 @@
+- [platformio](#platformio)
+- [ESPHome](#esphome)
+- [esptool](#esptool)
+
+# platformio
+https://docs.platformio.org/en/latest/tutorials/index.html
+
+pio: https://docs.platformio.org/en/latest/core/userguide/index.html
+- run: https://docs.platformio.org/en/latest/core/userguide/cmd_run.html#examples
+
+# ESPHome
+- pair to remote build
+- build on HAOS : /config/apps/
+- build on local Desktop WebUI : https://esphome.io/install/
+  - C:\esphb
 
 # esptool
-```
+```sh
 uv pip install esptool # D:\github\scripts\elec\
 
 esptool --chip esp32c3 --port COM4 chip-id
@@ -31,6 +46,8 @@ esptool --chip esp32c3 --port COM4 erase_flash
 
     Erasing flash (this may take a while)...
     Chip erase completed successfully in 17.0s
+
+esptool.py --port COM3 --baud 460800 read_flash 0x00000 0x400000 firmware_backup.bin # 0x400000 4MB / 0x1000000 16MB
 
 D:\天问Block>pyboard\esptool.exe --chip esp32c3 --baud 1500000 --port COM4 write_flash -z --erase-all 0x00 esp32c3.bin
 

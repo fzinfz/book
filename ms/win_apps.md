@@ -34,4 +34,4 @@ iex "& {$(irm get.scoop.sh -Proxy 'http://192.168.88.72:6081')} -Proxy 'http://1
 cross-platform: https://notes.ferro.pro/apps/
 
 ## du
-- treesize x64 / sum by .ext / icons by files size : https://diskanalyzer.com/
+- treesize x64 / sum by .ext / icons by files size | WizTree64.exe https://diskanalyzer.com/download

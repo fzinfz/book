@@ -61,8 +61,6 @@
 
     cd C:\Users\root\AppData\Roaming\Microsoft\Windows\Start Menu\Programs   
     shell:startup # Startup Folder
-
-    reg query "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP # Query .Net Framwork Versions  
     
     timedate.cpl # Date + Time + NTP
     netplwiz.exe # Auto Login

@@ -1,5 +1,13 @@
+- [OSS](#oss)
+  - [DeepSeek](#deepseek)
 - [CN](#cn)
 - [Compare](#compare)
+
+# OSS
+## DeepSeek
+https://github.com/deepseek-ai/deepseek-harness
+
+    npx @deepseek-ai/dsh web
 
 # CN
 

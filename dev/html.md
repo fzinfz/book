@@ -1,6 +1,7 @@
 
 <!-- TOC -->
 
+- [head](#head)
 - [Chrome](#chrome)
 - [Percent-encoding reserved](#percent-encoding-reserved)
 - [HTML5](#html5)
@@ -30,6 +31,17 @@
 - [Frameworks](#frameworks)
 
 <!-- /TOC -->
+
+# head
+```html
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Page Title</title>
+    <link rel="stylesheet" href="before-js.css">
+    <script async src=""></script>
+</head>
+```
 
 # Chrome
 

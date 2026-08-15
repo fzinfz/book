@@ -1,4 +1,4 @@
-- [Install](#install)
+- [init](#init)
 - [Daemonize](#daemonize)
   - [pm2](#pm2)
     - [config](#config)
@@ -8,12 +8,16 @@
   - [volta](#volta)
   - [nvm](#nvm)
 - [Frameworks](#frameworks)
+  - [Nuxt - Vue](#nuxt---vue)
+  - [Next.js - React](#nextjs---react)
+    - [vinext](#vinext)
 - [Versions](#versions)
+- [npm](#npm)
 
 
-# Install
-
-    curl -qL https://www.npmjs.com/install.sh | sh
+# init
+`npm install {package}`
+- empty folder: will create node_modules/package-lock.json/package.json
 
 # Daemonize
 ## pm2
@@ -87,18 +91,27 @@ https://volta.sh/
 https://github.com/nvm-sh/nvm
 
 # Frameworks
+## Nuxt - Vue
+https://nuxt.com/docs/4.x/examples/hello-world
 
-    cd project
-    npm install -g vinext  --verbose
-    'DEBUG="true"' | Out-File -FilePath .dev.vars -Encoding utf8
-    vinext dev          # Hot Module Replacement, :3000
-    vinext build        # Production build
-    vinext deploy       # Build and deploy to Cloudflare Workers
+## Next.js - React
+https://nextjs.org/docs/getting-started
+
+### vinext
+https://github.com/cloudflare/vinext
+- Run Next.js applications on Vite, with Cloudflare Workers as the primary deployment target.
 
 # Versions
 ![](https://raw.githubusercontent.com/nodejs/Release/master/schedule.svg)
 
-| byGrok    | npm v9 (~2022–2023)                  | npm v10 (~2023–2025)                       | npm v11 (~2025–2026) |
-|-----------|---------------|---------------------|---------------------|
-| Bundled   | 18 / 19                              | 20 / 22                                    | 22+ / 24+                                  |
-| Minimum   | ≥14.17                               | ≥18.17 \|\| ≥20.5                          | ≥18 / ≥20 / ≥22 (stricter)                 |
+https://nodejs.org/en/about/previous-releases
+
+# npm
+
+| Feature / Metric | npm v11 | npm v12 |
+| --- | --- | --- |
+| **Initial Release** | December 2024 / May 2025 | July 2026 |
+| **Bundled in Node.js** | **Node.js 24** (LTS) & Node.js 25 | **Node.js 26** (Current) |
+| **Minimum Node.js Required (`engines.node`)** | `>= 20.17.0` or `>= 22.9.0` | `^22.22.2 || ^24.15.0 || >= 26.0.0` |
+| **Node.js 18 / 20 Support** | Node 18 dropped; Node 20 supported | Node 18 & early Node 20 dropped |
+| **Notable Defaults & Security** | `--ignore-scripts` updated; parallel installation options | `allow-git` and `allow-remote` default to `"none"`; unapproved scripts blocked by default |

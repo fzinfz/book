@@ -1,3 +1,5 @@
+- [Hermes Agent](#hermes-agent)
+- [OpenSquilla](#opensquilla)
 - [Compare](#compare)
 - [OpenClaw](#openclaw)
 
@@ -15,7 +17,6 @@ Token-Efficient: https://github.com/opensquilla/opensquilla#key-features
 # Compare
 OpenSquilla	OpenClaw	Hermes Agent : https://opensquilla.ai/#comparison
 
-
 | | [OpenClaw](https://github.com/openclaw/openclaw) | [NanoBot](https://github.com/HKUDS/nanobot) | [PicoClaw](https://github.com/sipeed/picoclaw) | [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | [NullClaw](https://github.com/nullclaw/nullclaw) |
 |---|---|---|---|---|---|
 | **Language** | TypeScript | Python | Go | Rust | **Zig** |
@@ -30,6 +31,6 @@ origin not allowed (open the Control UI from the gateway host or allow it in gat
 
 ```
 "gateway.controlUi.allowedOrigins": [ 
-  "http://127.0.0.1:37798"         // 本地
+  "http://127.0.0.1:37798"
 ]
 ```

@@ -1,5 +1,7 @@
 - [File descriptor](#file-descriptor)
 - [Login \& Interactive](#login--interactive)
+  - [CLI](#cli)
+  - [Script](#script)
 - [Bash](#bash)
 - [Tools - Online](#tools---online)
 - [tmux](#tmux)
@@ -27,6 +29,10 @@ Non-Interactive Non-Login Shell：
 - Does NOT load /etc/profile, ~/.bash_profile, or ~/.bashrc.
 - $BASH_ENV — If this environment variable is set, Bash expands its value and executes the file named there before running the script.
 
+https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html
+
+## CLI
+
     # shopt -q login_shell && echo login_shell # more reliable than $0 "-"
 
     # su - root
@@ -44,7 +50,20 @@ Non-Interactive Non-Login Shell：
     # bash -c 'echo $0 : `shopt login_shell` \| $-'
     bash : login_shell off | hBc
 
-https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html
+## Script
+
+    # cat env_check.sh
+    echo $0 : `shopt login_shell` \| $-
+
+    # sh env_check.sh
+    env_check.sh: 1: shopt: not found
+    env_check.sh : |
+
+    # bash env_check.sh
+    env_check.sh : login_shell off | hB
+    # ./env_check.sh
+    ./env_check.sh : login_shell off | hB
+
 
 # Bash
 https://www.gnu.org/software/bash/manual/bash.html

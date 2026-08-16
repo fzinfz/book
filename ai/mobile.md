@@ -13,6 +13,7 @@ https://hermes-agent.nousresearch.com/docs
 # OpenSquilla
 Token-Efficient: https://github.com/opensquilla/opensquilla#key-features
 - routes across four tiers (T0–T3) to the cheapest capable model
+- channels — Feishu, Telegram, DingTalk, QQ, WeCom, Slack, Discord , etc
 
 # Compare
 OpenSquilla	OpenClaw	Hermes Agent : https://opensquilla.ai/#comparison

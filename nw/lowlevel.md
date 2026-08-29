@@ -279,19 +279,6 @@ https://en.wikipedia.org/wiki/Bit_rate
 IEEE 802.11a wireless network is the net bit rate of between 6 and 54 Mbit/s, while the gross bit rate is between 12 and 72 Mbit/s inclusive of error-correcting codes.  
 Ethernet 100Base-TX physical layer standard is 100 Mbit/s, while the gross bitrate is 125 Mbit/second.
 
-## Wireless
-https://en.wikipedia.org/wiki/List_of_device_bit_rates
-
-|Standard|Rate||Year|
-|---|---|---|
-|IEEE 802.11a|54 Mbit/s|6.75 MB/s|1999|
-|IEEE 802.11b|11 Mbit/s|1.375 MB/s|1999|
-|IEEE 802.11g|54 Mbit/s|6.75 MB/s|2003|
-|IEEE 802.16 (WiMAX)|70 Mbit/s|8.75 MB/s|2004|
-|IEEE 802.11n|600 Mbit/s|75 MB/s|2009|
-|IEEE 802.11ac (maximum theoretical speed)|6.8–6.93 Gbit/s|850–866.25 MB/s|2012|
-|IEEE 802.11ad (maximum theoretical speed)|7.14–7.2 Gbit/s|892.5–900 MB/s|2011|
-
 # FC
 https://en.wikipedia.org/wiki/Fibre_Channel
 

@@ -89,8 +89,8 @@ https://www.sphinx-doc.org/en/master/usage/configuration.html
 - html_additional_pages: .html files
 
 ### Table
-https://docs.espressif.com/projects/esp-docs/en/latest/writing-documentation/table.html
-    - span: https://return42.github.io/linuxdoc/linuxdoc-howto/table-markup.html#flat-table
+FlatTable: double-stage list 
+  - rspan/cspan: https://return42.github.io/linuxdoc/linuxdoc-howto/table-markup.html#flat-table
 
 ### Diagrams
 https://chiplicity.readthedocs.io/en/latest/Using_Sphinx/UsingGraphicsAndDiagramsInSphinx.html

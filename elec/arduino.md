@@ -1,7 +1,6 @@
 - [IDE](#ide)
 - [cli](#cli)
 - [Pinout](#pinout)
-- [ESP32](#esp32)
 - [Uno](#uno)
   - [Q](#q)
   - [R3](#r3)
@@ -37,11 +36,6 @@ arduino-cli config set directories.data TARGET_DIR
 | **Mark** | D_ | ~D_ | A_ |
 
 AREF: http://tronixstuff.com/2013/12/12/arduino-tutorials-chapter-22-aref-pin/
-
-# ESP32
-- All: https://products.espressif.com/#/product-comparison?names=ESP32-C3,ESP32-S3,ESP32-C6&type=SoC
-- S3: https://docs.arduino.cc/hardware/nano-esp32/
-- C3/C6/S3: https://wiki.seeedstudio.com/SeeedStudio_XIAO_Series_Introduction/#seeed-studio-xiao-series-comparison-table
 
 # Uno
 https://www.arduino.cc/en/hardware/#uno-family

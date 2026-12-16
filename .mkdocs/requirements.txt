@@ -1,4 +1,5 @@
-mkdocs==1.6.1
+mkdocs-ng
+mkdocs-material
 mkdocs-minify-plugin
 mkdocs-exclude
 mkdocs-redirects

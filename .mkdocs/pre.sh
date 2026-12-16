@@ -2,17 +2,16 @@ python3 --version
 mkdocs --version
 echo
 
-export DISABLE_MKDOCS_2_WARNING=true # properdocs = mkdocs v1
+export DISABLE_MKDOCS_2_WARNING=true # mkdocs-ng / properdocs = mkdocs v1
 
 echo [SHELL] $SHELL
 echo [PWD] $(pwd)
 echo
 
-path_site_packages=$( python3 -c 'import sysconfig; print(sysconfig.get_paths()["purelib"])' )
-
 skip_soft_links(){
 
-    path_files_py=$path_site_packages/mkdocs/structure/files.py
+    # mkdocs-ng exposes itself as `mkdocs` (site-packages/mkdocs is a dead copy) -> resolve via import
+    path_files_py=$( python3 -c 'import mkdocs.structure.files as m; print(m.__file__)' )
 
     grep "followlinks=True" $path_files_py && {
 

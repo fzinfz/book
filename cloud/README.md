@@ -2,6 +2,9 @@
 
 - [Domain Name lookup](#domain-name-lookup)
 - [Object Storage](#object-storage)
+  - [Self Hosted](#self-hosted)
+    - [RustFS](#rustfs)
+  - [Fuse](#fuse)
 - [HIDS uninstall](#hids-uninstall)
   - [jcloud](#jcloud)
   - [aliyun](#aliyun)
@@ -14,6 +17,15 @@ https://lookup.icann.org/
 
 # Object Storage
 China：tx COS | ali/jd OSS | hw OBS
+
+## Self Hosted
+### RustFS
+https://github.com/rustfs/rustfs
+
+## Fuse
+- https://rclone.org/commands/rclone_mount/
+- https://rclone.org/s3/#cloudflare-r2
+- https://developers.cloudflare.com/containers/examples/r2-fuse-mount/
 
 # HIDS uninstall
 ## jcloud

@@ -4,15 +4,16 @@
 - [Gemini - node](#gemini---node)
 - [Grok](#grok)
 - [qoder](#qoder)
-  - [Global](#global)
-  - [CN](#cn)
+    - [Global](#global)
+    - [CN](#cn)
 - [trae - python](#trae---python)
 
 # OpenCode
 
-    curl -fsSL https://opencode.ai/install | bash
+    curl -fsSL https://opencode.ai/v2/install | bash
 
-    npm install -g opencode-ai
+    # WebUI
+    opencode service set hostname 0.0.0.0 && opencode pair
 
 # mimo
 

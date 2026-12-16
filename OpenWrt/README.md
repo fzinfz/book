@@ -18,6 +18,7 @@
     - [Mode 802.11s](#mode-80211s)
     - [Mode AP - 802.11r](#mode-ap---80211r)
 - [Switch Chip](#switch-chip)
+    - [Bridge VLAN Filtering](#bridge-vlan-filtering)
     - [Bridged AP Setup](#bridged-ap-setup)
 - [Controller - OpenWISP](#controller---openwisp)
 - [Compile](#compile)
@@ -195,6 +196,10 @@ https://openwrt.org/docs/techref/swconfig
 
 https://openwrt.org/docs/guide-user/network/vlan/switch_configuration#vlan_explained_with_default_scenario_of_most_openwrt_routers
 - Each port `untagged` to exactly one VLAN ID
+
+## Bridge VLAN Filtering
+* add 'VLANS' 
+* br-lan = VLANS.1
 
 ## Bridged AP Setup
 

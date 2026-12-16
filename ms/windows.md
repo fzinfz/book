@@ -1,69 +1,84 @@
 <!-- TOC -->
 
 - [CMD](#cmd)
+    - [Shrink Partition](#shrink-partition)
+    - [WinSxS cleanup](#winsxs-cleanup)
 - [Versions](#versions)
 - [Windows 11](#windows-11)
 - [Components](#components)
 - [Driver Backup](#driver-backup)
-- [WinSxS cleanup](#winsxs-cleanup)
 - [powercfg](#powercfg)
 - [Disable BitLocker](#disable-bitlocker)
 - [Networking](#networking)
-  - [IP](#ip)
-  - [VLAN](#vlan)
+    - [IP](#ip)
+    - [VLAN](#vlan)
 - [Restore OS](#restore-os)
 - [DotNet versions query](#dotnet-versions-query)
 - [Configuration](#configuration)
-  - [Disable Windows Defender](#disable-windows-defender)
-  - [Disable update](#disable-update)
-  - [Registry locations](#registry-locations)
-  - [NFS mount](#nfs-mount)
-  - [Fix cifs/share mount](#fix-cifsshare-mount)
+    - [Disable Windows Defender](#disable-windows-defender)
+    - [Disable update](#disable-update)
+    - [Registry locations](#registry-locations)
+    - [NFS mount](#nfs-mount)
+    - [Fix cifs/share mount](#fix-cifsshare-mount)
 - [Installation](#installation)
-  - [Tools](#tools)
-  - [Force OOBE](#force-oobe)
+    - [Tools](#tools)
+    - [Force OOBE](#force-oobe)
 - [BCD](#bcd)
-  - [Fix boot](#fix-boot)
-    - [update-grub](#update-grub)
-  - [Fix boot partiton](#fix-boot-partiton)
-    - [EFI](#efi)
-  - [disk ATTRIBUTES](#disk-attributes)
-  - [IDE to AHCI after Installation](#ide-to-ahci-after-installation)
-  - [Uninstall software in safemode](#uninstall-software-in-safemode)
+    - [Fix boot](#fix-boot)
+        - [update-grub](#update-grub)
+    - [Fix boot partiton](#fix-boot-partiton)
+        - [EFI](#efi)
+    - [disk ATTRIBUTES](#disk-attributes)
+    - [IDE to AHCI after Installation](#ide-to-ahci-after-installation)
+    - [Uninstall software in safemode](#uninstall-software-in-safemode)
 - [services.msc](#servicesmsc)
 - [VS proxy](#vs-proxy)
 - [AD](#ad)
-  - [DC DNS](#dc-dns)
+    - [DC DNS](#dc-dns)
 - [Graphic](#graphic)
 - [Storge](#storge)
 - [Link](#link)
 - [CMD Tools](#cmd-tools)
-  - [Check and unclock file](#check-and-unclock-file)
-  - [Media Transfer Protocol](#media-transfer-protocol)
+    - [Check and unclock file](#check-and-unclock-file)
+    - [Media Transfer Protocol](#media-transfer-protocol)
 - [Server Core](#server-core)
-  - [MMC](#mmc)
+    - [MMC](#mmc)
 - [GUI Tools](#gui-tools)
-  - [sysinternals tools](#sysinternals-tools)
+    - [sysinternals tools](#sysinternals-tools)
 - [Linux Clients](#linux-clients)
 - [WLAN Hosted Network](#wlan-hosted-network)
 - [简繁体转换](#简繁体转换)
 - [mstsc](#mstsc)
-  - [GPU - NVIDIA](#gpu---nvidia)
-  - [CredSSP](#credssp)
+    - [GPU - NVIDIA](#gpu---nvidia)
+    - [CredSSP](#credssp)
 - [Disk tools](#disk-tools)
 - [KMS Activation](#kms-activation)
-  - [Windows](#windows)
-  - [Office](#office)
+    - [Windows](#windows)
+    - [Office](#office)
+- [Mini ISO](#mini-iso)
 
 <!-- /TOC -->
 
 # CMD
 
-    cd C:\Users\root\AppData\Roaming\Microsoft\Windows\Start Menu\Programs   
+    cd "~\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" # PS
     shell:startup # Startup Folder
     
     timedate.cpl # Date + Time + NTP
     netplwiz.exe # Auto Login
+
+## Shrink Partition
+
+    diskpart
+    select volume E
+    shrink desired=183000 # -183GB , better not diskgen when large
+
+## WinSxS cleanup
+
+    dism.exe /Online /Cleanup-Image /AnalyzeComponentStore
+    dism.exe /Online /Cleanup-Image /StartComponentCleanup # 30-day grace period
+    dism.exe /Online /Cleanup-Image /StartComponentCleanup /ResetBase # cannot /RestoreHealth
+    dism.exe /Online /Cleanup-Image /SPSuperseded # remove backup files needed to uninstall service packs
 
 # Versions
 https://learn.microsoft.com/en-us/windows/release-health/release-information
@@ -90,13 +105,6 @@ Download: https://www.microsoft.com/en-in/software-download/windows11
 # Driver Backup
 
     dism /online /export-driver /destination:d:\_drivers
-
-# WinSxS cleanup
-
-    dism.exe /Online /Cleanup-Image /AnalyzeComponentStore
-    dism.exe /Online /Cleanup-Image /StartComponentCleanup # 30-day grace period
-    dism.exe /Online /Cleanup-Image /StartComponentCleanup /ResetBase # do not plan to uninstall any currently installed updates
-    dism.exe /Online /Cleanup-Image /SPSuperseded # remove backup files needed to uninstall service packs
 
 # powercfg
 
@@ -375,3 +383,10 @@ https://docs.microsoft.com/en-us/deployoffice/vlactivation/gvlks
     cd OFFICE_DIR
     CSCRIPT OSPP.VBS /SETHST:192.168.88.101
     CSCRIPT OSPP.VBS /ACT
+
+# Mini ISO
+name | url
+-- | --
+customized Win11 | https://github.com/ntdevlabs/tiny11builder
+nano11 24H2 | https://nano11-dev.github.io/
+tiny10 23H2 | https://archive.org/details/tiny-10-23-h2

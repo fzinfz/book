@@ -24,7 +24,7 @@
 ## Wifi
 Ver | Link | Prepare | CMD
 -- | -- | -- | --
-Android 11 (API level 30)+ | https://developer.android.com/tools/adb#wireless-android11-command-line | MIUI: 设置前关悬浮球 | adb pair IP:PORT_Dynamic && adb connect IP:PORT
+Android 11 (API level 30)+ | https://developer.android.com/tools/adb#wireless-android11-command-line | MIUI: 设置前关悬浮球 | adb pair IP:PORT_Dynamic CODE # first time <br/> adb connect IP:PORT
 Android 10 (API level 29)- | https://developer.android.com/tools/adb#wireless | USB：adb tcpip 5555 && Disconnect | adb connect IP:5555
 
 ## devices
@@ -61,6 +61,7 @@ Android 10 (API level 29)- | https://developer.android.com/tools/adb#wireless | 
 
     # flutter apk
     cd [project] && flutter install
+    adb install .\build\app\outputs\flutter-apk\app-debug.apk
 
 ## Debug
 https://developer.android.com/studio/command-line/dumpsys.html#meminfo

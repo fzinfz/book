@@ -2,6 +2,7 @@
 - [platformio](#platformio)
 - [ESPHome](#esphome)
 - [esptool](#esptool)
+- [strapping pins](#strapping-pins)
 
 # ESP32
 - Comparison
@@ -10,7 +11,9 @@
 - Selector:   https://products.espressif.com/#/product-selector?filter={%22Series%22:[%22ESP32-C3(including%20ESP8685)%22,%22ESP8266%22,%22ESP32%22],%22Antenna%22:[%22Antenna%20Connector%22]}
 - Series: https://products.espressif.com/api/user/file/Espressif_SoC_Product_Portfolio.pdf
 
-- OSS: https://oshwhub.com/explore
+OSS
+- https://heypcb.ai/world
+- https://oshwhub.com/explore
   
 
 | Feature                 | ESP32 (original, e.g. ESP32-D0WD)        | ESP32-C3                                  |
@@ -103,3 +106,8 @@ D:\天问Block>pyboard\esptool.exe --chip esp32c3 --baud 1500000 --port COM4 wri
     Hash of data verified.
 
 ```
+
+# strapping pins
+https://esphome.io/guides/faq/#why-am-i-getting-a-warning-about-strapping-pins
+- read during the boot-up procedure
+- generally safe : no pull-up or pull-down resistors

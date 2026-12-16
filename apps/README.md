@@ -9,6 +9,8 @@
   - [NextCloud](#nextcloud)
 - [Sync](#sync)
   - [ResilioSync/BTSync](#resiliosyncbtsync)
+- [Backup](#backup)
+  - [restic](#restic)
 - [GPU](#gpu)
   - [OpenCL](#opencl)
 - [bench](#bench)
@@ -24,6 +26,7 @@
 - [sys](#sys)
   - [Sandbox](#sandbox)
   - [Glances - A top/htop alternative - Python](#glances---a-tophtop-alternative---python)
+- [aria2](#aria2)
 
 <!-- /TOC -->
 
@@ -70,6 +73,11 @@ https://docs.nextcloud.com/server/19/admin_manual/configuration_server/config_sa
 https://www.resilio.com/platforms/desktop/
 https://download-cdn.resilio.com/stable/windows64/Resilio-Sync_x64.exe  
 https://download-cdn.resilio.com/stable/linux-x64/resilio-sync_x64.tar.gz  
+
+# Backup
+## restic
+- https://github.com/restic/restic
+- https://restic.readthedocs.io/en/stable/010_introduction.html
 
 # GPU
 ## OpenCL
@@ -119,3 +127,6 @@ photo editing, and page layout. Free for individuals | https://www.affinity.stud
 https://github.com/nicolargo/glances  
 
     pip install glances[action,browser,cloud,cpuinfo,chart,docker,export,folders,gpu,ip,raid,snmp,web,wifi]
+
+# aria2
+win/mac/linux/fnos: https://motrix.app/download/
